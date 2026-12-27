@@ -1,5 +1,5 @@
 // Always tries the network first, keeps the last good copy for when there is none.
-const V = "d2c8e9bd82", C = "emmar-radar-" + V, FILES = [`app.css?v=${V}`, `app.js?v=${V}`, "img/icon-192.png"]; // build/pack.py writes the version
+const V = "f2c3443d15", C = "emmar-radar-" + V, FILES = [`app.css?v=${V}`, `app.js?v=${V}`, "img/icon-192.png"]; // build/pack.py writes the version
 addEventListener("install", e => { skipWaiting(); e.waitUntil(keep()); });
 async function keep() { // one whole version or none: when the page itself is not the new one yet, the old copy stays
   const c = await caches.open(C), page = await fetch("./", { cache: "reload" });

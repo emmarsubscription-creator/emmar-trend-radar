@@ -1,4 +1,5 @@
-// Runs every hour on GitHub Actions. Reads the two sources that allow it, brings the numbers of the
+// Runs every hour on GitHub Actions. Volume answers GitHub with 403, so it is asked once a day only and read by Claude instead.
+// Reads the two sources that allow it, brings the numbers of the
 // trends we already wrote up to date, and lists what is new. It never writes a reading of its own:
 // a new trend waits in "fresh" until its Arabic text is written into library.json.
 //   node robot/refresh.mjs            in the site's folder
@@ -107,10 +108,10 @@ export async function run({ now = new Date(), read = get, dir = "." } = {}) {
   let answered = 0;
   const src = async (name, fn) => { try { sources[name] = { ok: iso, at: await fn() }; answered++; } catch (e) { console.error(`::warning::${name}: ${e.message}`); sources[name] = { ...sources[name], failed: iso }; } };
 
-  await src("volume", async () => { const r = await volume(next.items, lib, read); next.fresh = r.fresh; return r.at; });
+  if (sources.volume?.failed?.slice(0, 10) !== iso.slice(0, 10)) await src("volume", async () => { const r = await volume(next.items, lib, read); next.fresh = r.fresh; return r.at; });
   await src("endless", async () => { const d = JSON.parse(await read(E)), r = feed(d, now); next.feed = grown(r.feed, was.feed); next.local = grown(r.local, was.local); return d.captured_at; });
 
-  next.items = next.items.filter(i => !old(i.url || i.ex[0].url, now) && (i.kind === "vid" || !(i.until && today > i.until) && age(i.measured, now) < (i.src.url.startsWith(V) ? 4 : 21)));
+  next.items = next.items.filter(i => !old(i.url || i.ex[0].url, now) && (i.kind === "vid" || !(i.until && today > i.until) && age(i.measured, now) < 21));
   const told = new Set(news.map(n => n.id)), before = new Set([...(was.fresh || []), ...(was.local?.rows || [])].map(r => r.id));
   const add = (id, title, body, url) => { if (!told.has(id) && !before.has(id)) news.push({ id, at: iso, title, body, url }); };
   for (const i of next.items) if (!have.has(i.id)) { i.first = today; if (!told.has(slug(i.src.url))) add(i.id, i.title, i.kind === "vid" ? `فيديو عقار من ${i.by}، ${i.value} ${i.label}` : `تريند فيديوهات جديد، ${i.value}`, "#" + i.id); }
