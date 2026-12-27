@@ -1,0 +1,37 @@
+name: hourly
+on:
+  schedule: [{ cron: "23 * * * *" }] # GitHub may start it some minutes late: the page shows the real time
+  workflow_dispatch:
+  push: { branches: [main], paths-ignore: ["data/**", "robot/told.json"] }
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: hourly }
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: { name: github-pages, url: "${{ steps.live.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node robot/refresh.mjs
+      - name: Send notices
+        continue-on-error: true
+        env:
+          PUSH_PRIVATE_KEY: ${{ secrets.PUSH_PRIVATE_KEY }}
+          PUSH_DEVICES: ${{ secrets.PUSH_DEVICES }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          if [ -n "$PUSH_DEVICES" ]; then npm install --no-save --no-package-lock web-push@3.6.7; fi
+          node robot/push.mjs
+      - name: Keep the new day (the check time alone is not worth a commit)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/20*.json robot
+          if ! git diff --cached --quiet; then git add data; git commit -m "Trends $(date -u +%FT%H:%MZ)"; git pull --rebase; git push; fi
+      - run: rm -rf node_modules && mkdir -p /tmp/site && cp -r index.html app.css app.js app.webmanifest sw.js version.json data img /tmp/site && if [ -f push.json ]; then cp push.json /tmp/site; fi
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: /tmp/site }
+      - id: live
+        uses: actions/deploy-pages@v4
