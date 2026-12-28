@@ -1,6 +1,6 @@
 {
  "day": "2026-12-28",
- "updated": "2026-12-28T13:30:29.731Z",
+ "updated": "2026-12-28T19:14:29.174Z",
  "sample": false,
  "items": [
   {
@@ -1075,13 +1075,21 @@
  "local": null,
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-28T12:48:43.836Z",
+  "seen": "2026-12-28T18:48:09.349Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
   },
   "say": "شيلنا اللي لايكاته أقل من 1% من مشاهداته، لأن غالبا وراه إعلان ممول. وده من آخر 45 يوم.",
   "rows": [
+   {
+    "id": "7722974872200039732",
+    "by": "@njeeld",
+    "text": "حبيت بس شفيني انفص بالبدايه",
+    "views": 4078281,
+    "likes": 95415,
+    "url": "https://www.tiktok.com/@njeeld/video/7722974872200039732"
+   },
    {
     "id": "7723303003243040006",
     "by": "@mbc1",
@@ -1107,20 +1115,12 @@
     "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
    },
    {
-    "id": "7723355908239035669",
-    "by": "@ali.al.amri.aden",
-    "text": "مين يقدر يركبها؟ أنا صورتها من تحت ودوخت، كيف اللي فوق؟ يومياتي من…",
-    "views": 1563189,
-    "likes": 66059,
-    "url": "https://www.tiktok.com/@ali.al.amri.aden/video/7723355908239035669"
-   },
-   {
-    "id": "7719257246743498004",
-    "by": "@asell.alm",
-    "text": "اصيل المبلع، لايك فولو",
-    "views": 1531999,
-    "likes": 36519,
-    "url": "https://www.tiktok.com/@asell.alm/video/7719257246743498004"
+    "id": "7723382175713742087",
+    "by": "@cascara5055",
+    "text": "فطور اي جنوبي",
+    "views": 1760536,
+    "likes": 30049,
+    "url": "https://www.tiktok.com/@cascara5055/video/7723382175713742087"
    }
   ]
  },
