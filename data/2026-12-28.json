@@ -1,6 +1,6 @@
 {
  "day": "2026-12-28",
- "updated": "2026-12-28T07:51:34.692Z",
+ "updated": "2026-12-28T13:30:29.731Z",
  "sample": false,
  "items": [
   {
@@ -1075,7 +1075,7 @@
  "local": null,
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-28T06:48:23.049Z",
+  "seen": "2026-12-28T12:48:43.836Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
@@ -1099,6 +1099,14 @@
     "url": "https://www.tiktok.com/@abo.3aid/video/7711403525791583506"
    },
    {
+    "id": "7710326300430454037",
+    "by": "@alanoud_abdulhakim",
+    "text": "قلبيييي سكوباااااا اناااا",
+    "views": 1823837,
+    "likes": 80544,
+    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
+   },
+   {
     "id": "7723355908239035669",
     "by": "@ali.al.amri.aden",
     "text": "مين يقدر يركبها؟ أنا صورتها من تحت ودوخت، كيف اللي فوق؟ يومياتي من…",
@@ -1107,20 +1115,12 @@
     "url": "https://www.tiktok.com/@ali.al.amri.aden/video/7723355908239035669"
    },
    {
-    "id": "7723359234867481874",
-    "by": "@nfah_mwdrn",
-    "text": "يومي اللبنانية، الشعب الصيني ماله حل",
-    "views": 1449151,
-    "likes": 15996,
-    "url": "https://www.tiktok.com/@nfah_mwdrn/video/7723359234867481874"
-   },
-   {
-    "id": "7723663533069716737",
-    "by": "@esme.9015",
-    "text": "شريحة بيتزا",
-    "views": 756419,
-    "likes": 44632,
-    "url": "https://www.tiktok.com/@esme.9015/video/7723663533069716737"
+    "id": "7719257246743498004",
+    "by": "@asell.alm",
+    "text": "اصيل المبلع، لايك فولو",
+    "views": 1531999,
+    "likes": 36519,
+    "url": "https://www.tiktok.com/@asell.alm/video/7719257246743498004"
    }
   ]
  },
