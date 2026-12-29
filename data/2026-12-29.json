@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "updated": "2026-12-28T19:14:29.174Z",
+ "updated": "2026-12-29T02:08:56.941Z",
  "sample": false,
  "items": [
   {
@@ -1075,7 +1075,7 @@
  "local": null,
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-28T18:48:09.349Z",
+  "seen": "2026-12-29T00:48:15.622Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
@@ -1099,20 +1099,16 @@
     "url": "https://www.tiktok.com/@mbc1/video/7723303003243040006"
    },
    {
-    "id": "7711403525791583506",
-    "by": "@abo.3aid",
-    "text": "قل الحمدلله عمر بن ضياءالدين ،،،",
-    "views": 1858084,
-    "likes": 514668,
-    "url": "https://www.tiktok.com/@abo.3aid/video/7711403525791583506"
-   },
-   {
     "id": "7710326300430454037",
     "by": "@alanoud_abdulhakim",
     "text": "قلبيييي سكوباااااا اناااا",
-    "views": 1823837,
-    "likes": 80544,
-    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
+    "views": 1826545,
+    "likes": 80670,
+    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037",
+    "more": {
+     "views": 2708,
+     "hours": 6
+    }
    },
    {
     "id": "7723382175713742087",
@@ -1121,6 +1117,14 @@
     "views": 1760536,
     "likes": 30049,
     "url": "https://www.tiktok.com/@cascara5055/video/7723382175713742087"
+   },
+   {
+    "id": "7723622141765111073",
+    "by": "@khattaf.alawlapi",
+    "text": "عيد الأضحى، معاناة الفقراء",
+    "views": 1574933,
+    "likes": 85038,
+    "url": "https://www.tiktok.com/@khattaf.alawlapi/video/7723622141765111073"
    }
   ]
  },
