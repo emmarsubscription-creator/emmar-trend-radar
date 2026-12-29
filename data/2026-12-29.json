@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "updated": "2026-12-29T02:08:56.941Z",
+ "updated": "2026-12-29T08:22:41.328Z",
  "sample": false,
  "items": [
   {
@@ -1072,10 +1072,28 @@
    }
   }
  ],
- "local": null,
+ "local": {
+  "title": "عقار في الفيد السعودي دلوقتي",
+  "seen": "2026-12-29T06:48:37.657Z",
+  "src": {
+   "name": "Endless Social Radar",
+   "url": "https://endless.app/radar/tiktok/saudi-arabia"
+  },
+  "say": "1 من 30 فيديو.",
+  "rows": [
+   {
+    "id": "7724115064625630470",
+    "by": "@osxxl",
+    "text": "برج المملكة واحدا من أبرز المعالم المعمارية في الرياض، ورمزا حديثا…",
+    "views": 390878,
+    "likes": 68605,
+    "url": "https://www.tiktok.com/@osxxl/video/7724115064625630470"
+   }
+  ]
+ },
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-29T00:48:15.622Z",
+  "seen": "2026-12-29T06:48:37.657Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
@@ -1091,24 +1109,12 @@
     "url": "https://www.tiktok.com/@njeeld/video/7722974872200039732"
    },
    {
-    "id": "7723303003243040006",
-    "by": "@mbc1",
-    "text": "الرح الة السعودي إبراهيم جحاف: لو تعطيني دبابة ومليون ريال ما راح…",
-    "views": 2027957,
-    "likes": 31372,
-    "url": "https://www.tiktok.com/@mbc1/video/7723303003243040006"
-   },
-   {
     "id": "7710326300430454037",
     "by": "@alanoud_abdulhakim",
     "text": "قلبيييي سكوباااااا اناااا",
     "views": 1826545,
     "likes": 80670,
-    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037",
-    "more": {
-     "views": 2708,
-     "hours": 6
-    }
+    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
    },
    {
     "id": "7723382175713742087",
@@ -1125,6 +1131,14 @@
     "views": 1574933,
     "likes": 85038,
     "url": "https://www.tiktok.com/@khattaf.alawlapi/video/7723622141765111073"
+   },
+   {
+    "id": "7719257246743498004",
+    "by": "@asell.alm",
+    "text": "اصيل المبلع، لايك فولو",
+    "views": 1531999,
+    "likes": 36519,
+    "url": "https://www.tiktok.com/@asell.alm/video/7719257246743498004"
    }
   ]
  },
@@ -1409,5 +1423,13 @@
    }
   ]
  },
- "news": []
+ "news": [
+  {
+   "id": "7724115064625630470",
+   "at": "2026-12-29T08:22:41.328Z",
+   "title": "برج المملكة واحدا من أبرز المعالم المعمارية في الرياض، ورمزا حديثا…",
+   "body": "عقار ظهر في الفيد السعودي، من @osxxl",
+   "url": "#re"
+  }
+ ]
 }
