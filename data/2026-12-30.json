@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "updated": "2026-12-29T19:17:55.137Z",
+ "updated": "2026-12-29T21:57:46.662Z",
  "sample": false,
  "items": [
   {
@@ -1040,35 +1040,6 @@
    "src": {
     "name": "Volume",
     "url": "https://tryvolume.app/working/travel/first-look-at-a-brand-new-spot"
-   }
-  },
-  {
-   "id": "v-7708140198357470471",
-   "tab": "re",
-   "kind": "vid",
-   "where": "world",
-   "title": "بيوت صغيرة للإيجار في جنوب أفريقيا",
-   "orig": "@realestate_with_terry, 2026-11-15",
-   "by": "@realestate_with_terry",
-   "on": [
-    "tiktok"
-   ],
-   "url": "https://www.tiktok.com/@realestate_with_terry/video/7708140198357470471",
-   "date": "2026-11-15",
-   "value": "108.7K",
-   "label": "مشاهدة",
-   "proof": "",
-   "measured": "2026-12-28",
-   "first": "2026-12-28",
-   "ex": [
-    {
-     "by": "@realestate_with_terry",
-     "url": "https://www.tiktok.com/@realestate_with_terry/video/7708140198357470471"
-    }
-   ],
-   "src": {
-    "name": "تيك توك",
-    "url": "https://www.tiktok.com/@realestate_with_terry/video/7708140198357470471"
    }
   }
  ],
