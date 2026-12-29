@@ -1,6 +1,6 @@
 {
  "day": "2026-12-29",
- "updated": "2026-12-29T13:25:06.362Z",
+ "updated": "2026-12-29T19:17:55.137Z",
  "sample": false,
  "items": [
   {
@@ -1072,42 +1072,16 @@
    }
   }
  ],
- "local": {
-  "title": "عقار في الفيد السعودي دلوقتي",
-  "seen": "2026-12-29T12:48:41.913Z",
-  "src": {
-   "name": "Endless Social Radar",
-   "url": "https://endless.app/radar/tiktok/saudi-arabia"
-  },
-  "say": "1 من 30 فيديو.",
-  "rows": [
-   {
-    "id": "7724115064625630470",
-    "by": "@osxxl",
-    "text": "برج المملكة واحدا من أبرز المعالم المعمارية في الرياض، ورمزا حديثا…",
-    "views": 390878,
-    "likes": 68605,
-    "url": "https://www.tiktok.com/@osxxl/video/7724115064625630470"
-   }
-  ]
- },
+ "local": null,
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-29T12:48:41.913Z",
+  "seen": "2026-12-29T18:48:46.401Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
   },
   "say": "شيلنا اللي لايكاته أقل من 1% من مشاهداته، لأن غالبا وراه إعلان ممول. وده من آخر 45 يوم.",
   "rows": [
-   {
-    "id": "7722974872200039732",
-    "by": "@njeeld",
-    "text": "حبيت بس شفيني انفص بالبدايه",
-    "views": 4078281,
-    "likes": 95415,
-    "url": "https://www.tiktok.com/@njeeld/video/7722974872200039732"
-   },
    {
     "id": "7710326300430454037",
     "by": "@alanoud_abdulhakim",
@@ -1117,12 +1091,12 @@
     "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
    },
    {
-    "id": "7723382175713742087",
-    "by": "@cascara5055",
-    "text": "فطور اي جنوبي",
-    "views": 1760536,
-    "likes": 30049,
-    "url": "https://www.tiktok.com/@cascara5055/video/7723382175713742087"
+    "id": "7723975654806474004",
+    "by": "@nbk20a",
+    "text": "امير يستقبل الطفل تميم",
+    "views": 1769074,
+    "likes": 68126,
+    "url": "https://www.tiktok.com/@nbk20a/video/7723975654806474004"
    },
    {
     "id": "7723622141765111073",
@@ -1131,6 +1105,14 @@
     "views": 1574933,
     "likes": 85038,
     "url": "https://www.tiktok.com/@khattaf.alawlapi/video/7723622141765111073"
+   },
+   {
+    "id": "7724430250704178453",
+    "by": "@iiloqe_",
+    "text": "مصعب السرحاني",
+    "views": 1265602,
+    "likes": 71961,
+    "url": "https://www.tiktok.com/@iiloqe_/video/7724430250704178453"
    },
    {
     "id": "7724107130478939400",
