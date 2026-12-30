@@ -1,6 +1,6 @@
 {
  "day": "2026-12-30",
- "updated": "2026-12-29T21:57:46.662Z",
+ "updated": "2026-12-30T01:27:38.495Z",
  "sample": false,
  "items": [
   {
@@ -1046,7 +1046,7 @@
  "local": null,
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-29T18:48:46.401Z",
+  "seen": "2026-12-30T00:48:33.888Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
@@ -1054,12 +1054,12 @@
   "say": "شيلنا اللي لايكاته أقل من 1% من مشاهداته، لأن غالبا وراه إعلان ممول. وده من آخر 45 يوم.",
   "rows": [
    {
-    "id": "7710326300430454037",
-    "by": "@alanoud_abdulhakim",
-    "text": "قلبيييي سكوباااااا اناااا",
-    "views": 1826545,
-    "likes": 80670,
-    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
+    "id": "7711403525791583506",
+    "by": "@abo.3aid",
+    "text": "قل الحمدلله عمر بن ضياءالدين ،،،",
+    "views": 1935370,
+    "likes": 535982,
+    "url": "https://www.tiktok.com/@abo.3aid/video/7711403525791583506"
    },
    {
     "id": "7723975654806474004",
@@ -1070,14 +1070,6 @@
     "url": "https://www.tiktok.com/@nbk20a/video/7723975654806474004"
    },
    {
-    "id": "7723622141765111073",
-    "by": "@khattaf.alawlapi",
-    "text": "عيد الأضحى، معاناة الفقراء",
-    "views": 1574933,
-    "likes": 85038,
-    "url": "https://www.tiktok.com/@khattaf.alawlapi/video/7723622141765111073"
-   },
-   {
     "id": "7724430250704178453",
     "by": "@iiloqe_",
     "text": "مصعب السرحاني",
@@ -1086,12 +1078,20 @@
     "url": "https://www.tiktok.com/@iiloqe_/video/7724430250704178453"
    },
    {
-    "id": "7724107130478939400",
-    "by": "@sr5678904",
-    "text": "وعبر",
-    "views": 1197730,
-    "likes": 13429,
-    "url": "https://www.tiktok.com/@sr5678904/video/7724107130478939400"
+    "id": "7724427795018894600",
+    "by": "@mushplatf",
+    "text": "لما سألنا ضيوفنا.. يشبهونك بمين؟",
+    "views": 921537,
+    "likes": 12274,
+    "url": "https://www.tiktok.com/@mushplatf/video/7724427795018894600"
+   },
+   {
+    "id": "7724399426902543624",
+    "by": "@lindaalfaisal_",
+    "text": "لأنكم اخواتي وطاقتي الإيجابية راح انزل لكم كل الكواليس وآخر شي فلوق…",
+    "views": 558017,
+    "likes": 24956,
+    "url": "https://www.tiktok.com/@lindaalfaisal_/video/7724399426902543624"
    }
   ]
  },
