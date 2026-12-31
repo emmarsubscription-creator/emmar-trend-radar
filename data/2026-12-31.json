@@ -1,6 +1,6 @@
 {
  "day": "2026-12-31",
- "updated": "2026-12-31T01:24:57.599Z",
+ "updated": "2026-12-31T07:36:28.879Z",
  "sample": false,
  "items": [
   {
@@ -999,13 +999,21 @@
  "local": null,
  "feed": {
   "title": "اللي السعوديين متفاعلين معاه",
-  "seen": "2026-12-31T00:48:40.282Z",
+  "seen": "2026-12-31T06:48:53.745Z",
   "src": {
    "name": "Endless Social Radar",
    "url": "https://endless.app/radar/tiktok/saudi-arabia"
   },
   "say": "شيلنا اللي لايكاته أقل من 1% من مشاهداته، لأن غالبا وراه إعلان ممول. وده من آخر 45 يوم.",
   "rows": [
+   {
+    "id": "7712982207559683336",
+    "by": "@om_aseel08",
+    "text": "حبيب قلبي لي تعبناه معانا، كم مره عدنا",
+    "views": 9440960,
+    "likes": 258814,
+    "url": "https://www.tiktok.com/@om_aseel08/video/7712982207559683336"
+   },
    {
     "id": "7723355908239035669",
     "by": "@ali.al.amri.aden",
@@ -1015,36 +1023,28 @@
     "url": "https://www.tiktok.com/@ali.al.amri.aden/video/7723355908239035669"
    },
    {
+    "id": "7711403525791583506",
+    "by": "@abo.3aid",
+    "text": "قل الحمدلله عمر بن ضياءالدين ،،،",
+    "views": 1966242,
+    "likes": 543782,
+    "url": "https://www.tiktok.com/@abo.3aid/video/7711403525791583506"
+   },
+   {
+    "id": "7710326300430454037",
+    "by": "@alanoud_abdulhakim",
+    "text": "قلبيييي سكوباااااا اناااا",
+    "views": 1833632,
+    "likes": 81001,
+    "url": "https://www.tiktok.com/@alanoud_abdulhakim/video/7710326300430454037"
+   },
+   {
     "id": "7724487886594116871",
     "by": "@queengigii2",
     "text": "ذهب",
     "views": 1019098,
     "likes": 180841,
     "url": "https://www.tiktok.com/@queengigii2/video/7724487886594116871"
-   },
-   {
-    "id": "7724894527881776391",
-    "by": "@rahafalq50",
-    "text": "زوجي",
-    "views": 499914,
-    "likes": 15212,
-    "url": "https://www.tiktok.com/@rahafalq50/video/7724894527881776391"
-   },
-   {
-    "id": "7724421139119738132",
-    "by": "@yaquut7",
-    "text": "ذهب السعودية، اسعار الذهب",
-    "views": 414332,
-    "likes": 5300,
-    "url": "https://www.tiktok.com/@yaquut7/video/7724421139119738132"
-   },
-   {
-    "id": "7724677133997591828",
-    "by": "@z4.iaa",
-    "text": "انا والله اهوااك واعشقك",
-    "views": 259623,
-    "likes": 8497,
-    "url": "https://www.tiktok.com/@z4.iaa/video/7724677133997591828"
    }
   ]
  },
