@@ -1,6 +1,6 @@
 {
  "day": "2026-12-31",
- "updated": "2026-12-31T13:19:56.484Z",
+ "updated": "2026-12-31T16:05:03.383Z",
  "sample": false,
  "items": [
   {
@@ -963,36 +963,6 @@
    "src": {
     "name": "تيك توك",
     "url": "https://www.tiktok.com/@nasqrealestate/video/7709954459194985780"
-   }
-  },
-  {
-   "id": "v-DfzufUvgGz9",
-   "tab": "re",
-   "kind": "vid",
-   "where": "world",
-   "title": "بيت بيشيل 20 عربية",
-   "orig": "@nick.arace, 2026-11-16",
-   "by": "@nick.arace",
-   "on": [
-    "instagram"
-   ],
-   "url": "https://www.instagram.com/reel/DfzufUvgGz9/",
-   "date": "2026-11-16",
-   "value": "27K",
-   "label": "لايك",
-   "proof": "×14.4 المعتاد عند @nick.arace",
-   "measured": "2026-12-27",
-   "ex": [
-    {
-     "by": "@nick.arace",
-     "url": "https://www.instagram.com/reel/DfzufUvgGz9/",
-     "hook": "بيت بيشيل 20 عربية",
-     "m": "27K"
-    }
-   ],
-   "src": {
-    "name": "انستجرام",
-    "url": "https://www.instagram.com/reel/DfzufUvgGz9/"
    }
   }
  ],
